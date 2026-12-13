@@ -4,7 +4,8 @@
   "description": "",
   "main": "nist800-171r3-questions.js",
   "scripts": {
-    "build:css": "npx tailwindcss -i ./input.css -o ./styles.css --watch"
+    "build:css": "npx tailwindcss -i ./input.css -o ./styles.css --watch",
+    "build:css:prod": "npx tailwindcss -i ./input.css -o ./styles.css --minify"
   },
   "keywords": [],
   "author": "",

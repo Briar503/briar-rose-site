@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neotracker Beta — Music tracker for Mac</title>
+  <meta name="description" content="Write beats on your keyboard, shape samples and synths, and mix complete songs in Neotracker, a native music tracker beta for Mac built as a hobby project.">
+  <meta name="theme-color" content="#0b0819">
+  <link rel="icon" href="assets/raccoon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="apple" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M17.1 12.65c-.02-2.78 2.24-4.12 2.35-4.19-1.29-1.89-3.29-2.14-4-2.17-1.7-.18-3.33 1.01-4.18 1.01-.88 0-2.2-.99-3.63-.96-1.85.03-3.58 1.09-4.54 2.75-1.97 3.4-.5 8.41 1.38 11.15.92 1.34 1.99 2.82 3.43 2.77 1.37-.05 1.9-.89 3.57-.89 1.65 0 2.12.89 3.57.86 1.47-.03 2.4-1.34 3.31-2.68 1.07-1.55 1.51-3.07 1.53-3.16-.03-.01-2.76-1.06-2.79-4.49ZM14.3 4.49C15.09 3.53 15.63 2.2 15.48.85c-1.15.05-2.56.78-3.38 1.73-.74.84-1.41 2.22-1.24 3.5 1.29.1 2.62-.66 3.44-1.59Z"/>
+    </symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 1 1 1h14q1 0 1-1v-4"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  </svg>
+
+  <header>
+    <a class="brand" href="#top"><img src="assets/raccoon.svg" alt="" width="36" height="34">Neotracker</a>
+    <nav aria-label="Main">
+      <a href="#screenshots">Screenshots</a>
+      <a href="#features">Features</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <a class="back-link" href="../">&larr; briarrose.site</a>
+      <button type="button" class="button small" aria-haspopup="dialog" aria-controls="download"><svg aria-hidden="true"><use href="#down"/></svg>Download</button>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <div class="hero">
+      <h1>Neotracker</h1>
+      <p>A keyboard-first music tracker for Mac. Sequence beats, shape sounds, and mix full songs in one native app.</p>
+      <div class="actions">
+        <button type="button" class="button primary" aria-haspopup="dialog" aria-controls="download"><svg aria-hidden="true"><use href="#apple"/></svg>Download for Mac</button>
+      </div>
+      <small>macOS 15+ <b>&middot;</b> Apple silicon <b>&middot;</b> Free Beta <b>&middot;</b> Hobby Project</small>
+    </div>
+
+    <figure id="screenshots" aria-label="Neotracker screenshots">
+      <a class="window" href="assets/studio.webp" aria-label="Enlarge current screenshot">
+        <span class="titlebar"><i></i><i></i><i></i><span>Neon Breakbeat</span><svg aria-hidden="true"><use href="#expand"/></svg></span>
+        <img src="assets/studio.webp" width="2880" height="1780" alt="Neon Breakbeat in Neotracker’s dark workspace with the sampler, song matrix, multitrack patterns and mixing console open." fetchpriority="high">
+      </a>
+      <figcaption>
+        <div class="choices">
+          <a href="assets/studio.webp" aria-current="true">Studio</a>
+          <a href="assets/tracks.webp" data-alt="Drum, bass and melody patterns lined up side by side in the All Tracks view.">All Tracks</a>
+          <a href="assets/synth.webp" data-alt="FM Bass settings in the Sound pane with the virtual piano keyboard below.">FM synth</a>
+          <a href="assets/poly.webp" data-title="Polyrhythm Study" data-alt="Polyrhythm Study with triplet hats and bass running at different step lengths in the light theme.">Light mode</a>
+        </div>
+      </figcaption>
+    </figure>
+
+    <section id="features">
+      <h2>From first kick to final mix.</h2>
+      <div class="features">
+        <article>
+          <div class="detail"><img src="assets/tracks.webp" loading="lazy" alt=""></div>
+          <h3>Write at typing speed</h3>
+          <p>Play notes on your Mac keyboard or record from MIDI. Select a song row to see every part side by side, then nudge a snare into place while the loop plays.</p>
+        </article>
+        <article>
+          <div class="detail"><img src="assets/studio.webp" loading="lazy" alt=""></div>
+          <h3>Make a kit out of anything</h3>
+          <p>Record a sound and slice it into playable hits. Layer a bass line or melody with the built-in subtractive, FM, and drum synths.</p>
+        </article>
+        <article>
+          <div class="detail"><img src="assets/studio.webp" loading="lazy" alt=""></div>
+          <h3>Finish in the tracker</h3>
+          <p>Stack four effects per track, dial in reverb and tempo-synced delay, then export the whole mix or individual tracks as WAV files.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="workflow">
+      <h2>Built as an AI Engineering Lab.</h2>
+      <p class="workflow-intro">
+        Neotracker is a personal hobby project shared here as a free beta snapshot—with no promise of future releases beyond this build. Its main goal was practicing modern AI-assisted software engineering workflows on a real native Swift 6 / SwiftUI and C++20 DSP application.
+      </p>
+      <div class="workflow-grid">
+        <div class="workflow-card">
+          <span class="workflow-kicker">01 / Architecture</span>
+          <h3>Spec-Driven Architecture</h3>
+          <p>Maintained living design specs, workspace agent rules, and automated hooks to keep five native modules (<code>NeotrackerDSP</code>, <code>NeotrackerCore</code>, <code>NeotrackerVST3</code>, <code>NeotrackerAudioHost</code>, <code>NeotrackerUI</code>) coherent across rapid iterations.</p>
+        </div>
+        <div class="workflow-card">
+          <span class="workflow-kicker">02 / Coordination</span>
+          <h3>Parallel Multi-Agent Workflows</h3>
+          <p>Coordinated branch-isolated AI workstreams across DSP, VST3/AU audio hosting, persistence, keyboard routing, and SwiftUI performance before integrating cleanly back to <code>main</code>.</p>
+        </div>
+        <div class="workflow-card">
+          <span class="workflow-kicker">03 / Quality</span>
+          <h3>Verification-Driven Releases</h3>
+          <p>Paired every module with dedicated automated Swift and C++ test suites, UI workflow tests, and repeatable build and signing scripts to validate behavior end-to-end.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <h2>Before you play</h2>
+      <div>
+        <details>
+          <summary>What do I need to run Neotracker?</summary>
+          <p>A Mac with Apple silicon and macOS 15 or later. You can write a whole song using just the computer keyboard and the included sounds.</p>
+        </details>
+        <details>
+          <summary>How do I get started with a tracker?</summary>
+          <p>Open Neon Breakbeat in the launcher and press Space to play. Notes run from top to bottom. Select a row number in Song to see the parts together, then change a kick or hat in the Pattern grid. The demo opens as an untitled project, so you can save your own version.</p>
+        </details>
+        <details>
+          <summary>How do I turn a loop into a song?</summary>
+          <p>Reuse a pattern across several rows in Song. Transpose a bass line for the chorus, or clone the drum pattern and change just the last bar. For rhythms that shift against each other, try Polyrhythm Study and listen to the triplet hats over the shorter bass pattern.</p>
+        </details>
+        <details>
+          <summary>Can I use my own sounds?</summary>
+          <p>Yes. Import samples from your Mac, record live through an audio input or microphone, control external MIDI instruments, or load Audio Unit and VST3 instruments and effects directly on tracks.</p>
+        </details>
+        <details>
+          <summary>Can I finish a track in another app?</summary>
+          <p>Yes. Export a stereo mix or a separate WAV file for each track. Choose the full song or just a loop, then drag the files into your preferred audio editor.</p>
+        </details>
+        <details>
+          <summary>Why does macOS warn about an unidentified developer?</summary>
+          <p>This hobby beta is ad-hoc signed rather than Apple-notarized. Unzip the download, drag <code>Neotracker.app</code> into Applications, and if macOS blocks the first launch, open System Settings &rarr; Privacy &amp; Security and click Open Anyway.</p>
+        </details>
+        <details>
+          <summary>Will there be future updates?</summary>
+          <p>Neotracker is a hobby project shared as a free beta snapshot with no formal roadmap or commitment to future releases.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#top"><img src="assets/raccoon.svg" width="34" height="32" alt="">Neotracker</a>
+    <a class="back-link" href="../">&larr; Back to briarrose.site</a>
+    <button type="button" class="button primary" aria-haspopup="dialog" aria-controls="download"><svg aria-hidden="true"><use href="#apple"/></svg>Download Beta</button>
+  </footer>
+
+  <dialog id="download" aria-labelledby="download-title">
+    <button type="button" class="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button>
+    <img src="assets/raccoon.svg" width="62" height="58" alt="">
+    <h2 id="download-title">Neotracker Beta for Mac</h2>
+    <small>macOS 15+ <b>&middot;</b> Apple silicon <b>&middot;</b> Free Beta (6.7 MB .zip)</small>
+    <p class="install-note">Hobby project beta shared as-is. Unzip and drag <code>Neotracker.app</code> to Applications. Because this build is ad-hoc signed, if macOS blocks first launch, open System Settings &rarr; Privacy &amp; Security &rarr; Open Anyway.</p>
+    <div class="dialog-actions">
+      <a class="button primary download-link" href="Neotracker-Beta-macOS.zip" download><svg aria-hidden="true"><use href="#apple"/></svg>Download Beta (.zip)</a>
+    </div>
+  </dialog>
+
+  <dialog id="viewer" aria-label="Screenshot viewer">
+    <img alt="">
+    <div>
+      <button type="button" class="prev" aria-label="Previous screenshot"><svg><use href="#next"/></svg></button>
+      <span aria-live="polite"></span>
+      <button type="button" class="next" aria-label="Next screenshot"><svg><use href="#next"/></svg></button>
+      <a target="_blank" rel="noopener" aria-label="Open full-size image in a new tab"><svg><use href="#expand"/></svg></a>
+      <button type="button" class="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>

@@ -32,3 +32,174 @@
     --font-sans: "Inter", sans-serif;
     --font-serif: "Playfair Display", serif;
 }
+
+:root {
+    color-scheme: light;
+    scrollbar-gutter: stable;
+    scroll-padding-top: 5.5rem;
+    --in-oklab: ;
+}
+
+:root.dark {
+    color-scheme: dark;
+}
+
+@supports (background: linear-gradient(in oklab, white, black)) {
+    :root {
+        --in-oklab: in oklab;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+body {
+    line-height: 1.6;
+    overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3 {
+    text-wrap: balance;
+}
+
+p {
+    text-wrap: pretty;
+}
+
+:where(a:any-link, button, [tabindex]):focus-visible {
+    outline: 2px solid var(--color-rose-700);
+    outline-offset: 3px;
+}
+
+.dark :where(a:any-link, button, [tabindex]):focus-visible {
+    outline: 2px solid var(--color-rose-300);
+    outline-offset: 3px;
+}
+
+/* Subtle atmospheric hero backdrop */
+.hero-atmosphere {
+    background-image:
+        radial-gradient(ellipse 65% 50% at 15% 20%, color-mix(in oklab, var(--color-rose-100) 75%, transparent), transparent 70%),
+        radial-gradient(ellipse 55% 45% at 85% 75%, color-mix(in oklab, var(--color-amber-100) 70%, transparent), transparent 72%);
+}
+
+.dark .hero-atmosphere {
+    background-image:
+        radial-gradient(ellipse 65% 50% at 15% 20%, color-mix(in oklab, var(--color-rose-900) 32%, transparent), transparent 72%),
+        radial-gradient(ellipse 55% 45% at 85% 75%, color-mix(in oklab, var(--color-amber-900) 24%, transparent), transparent 75%);
+}
+
+/* Tactile 3D frame for the Productivity Centaur cover */
+.ebook-cover-frame {
+    position: relative;
+    box-shadow:
+        4px 0 0 -1px #e7e5e4,
+        5px 0 0 -1px #d6d3d1,
+        9px 0 0 -2px #f5f5f4,
+        10px 0 0 -2px var(--color-amber-500),
+        0 24px 48px -12px rgb(0 0 0 / 0.55);
+}
+
+.ebook-cover-frame::before {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 0;
+    width: 14px;
+    background: linear-gradient(
+        to right,
+        rgb(0 0 0 / 0.16) 0%,
+        rgb(255 255 255 / 0.35) 32%,
+        rgb(0 0 0 / 0.06) 55%,
+        transparent 100%
+    );
+    pointer-events: none;
+    z-index: 2;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .ebook-cover-frame {
+        rotate: 2deg;
+        transition:
+            rotate 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+            translate 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+            box-shadow 0.45s ease;
+    }
+
+    .ebook-cover-frame:hover {
+        rotate: 0deg;
+        translate: 0 -4px;
+    }
+}
+
+/* Entrance animations (static final state for reduced-motion) */
+.animate-fade-in-up {
+    opacity: 1;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        translate: 0 14px;
+    }
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .animate-fade-in-up {
+        animation: fadeInUp 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .delay-100 {
+        animation-delay: 100ms;
+    }
+
+    .delay-200 {
+        animation-delay: 200ms;
+    }
+
+    .delay-300 {
+        animation-delay: 300ms;
+    }
+}
+
+/* Progressive scroll reveal */
+@media (prefers-reduced-motion: no-preference) {
+    @supports ((animation-timeline: view()) and (animation-range: entry)) {
+        @keyframes scrollReveal {
+            from {
+                opacity: 0;
+                translate: 0 18px;
+            }
+            to {
+                opacity: 1;
+                translate: 0 0;
+            }
+        }
+
+        .reveal-on-scroll {
+            animation: scrollReveal linear both;
+            animation-timeline: view();
+            animation-range: entry 0% entry 20%;
+        }
+    }
+}
+
+@media (forced-colors: active) {
+    .hero-atmosphere {
+        background-image: none;
+    }
+
+    .ebook-cover-frame {
+        box-shadow: none;
+        border: 1px solid CanvasText;
+    }
+}
