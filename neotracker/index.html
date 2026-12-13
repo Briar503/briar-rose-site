@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Neotracker Beta — Music tracker for Mac</title>
-  <meta name="description" content="Write beats on your keyboard, shape samples and synths, and mix complete songs in Neotracker, a native music tracker beta for Mac built as a hobby project.">
+  <meta name="description" content="Write beats on your keyboard, shape samples and synths, and mix complete songs in Neotracker, a native music tracker for Mac.">
   <meta name="theme-color" content="#0b0819">
   <link rel="icon" href="assets/raccoon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
@@ -27,7 +27,6 @@
     <nav aria-label="Main">
       <a href="#screenshots">Screenshots</a>
       <a href="#features">Features</a>
-      <a href="#workflow">Workflow</a>
       <a href="#faq">FAQ</a>
     </nav>
     <div class="header-actions">
@@ -43,7 +42,7 @@
       <div class="actions">
         <button type="button" class="button primary" aria-haspopup="dialog" aria-controls="download"><svg aria-hidden="true"><use href="#apple"/></svg>Download for Mac</button>
       </div>
-      <small>macOS 15+ <b>&middot;</b> Apple silicon <b>&middot;</b> Free Beta <b>&middot;</b> Hobby Project</small>
+      <small>macOS 15+ <b>&middot;</b> Apple silicon <b>&middot;</b> Free Beta</small>
     </div>
 
     <figure id="screenshots" aria-label="Neotracker screenshots">
@@ -82,30 +81,6 @@
       </div>
     </section>
 
-    <section id="workflow">
-      <h2>Built as an AI Engineering Lab.</h2>
-      <p class="workflow-intro">
-        Neotracker is a personal hobby project shared here as a free beta snapshot—with no promise of future releases beyond this build. Its main goal was practicing modern AI-assisted software engineering workflows on a real native Swift 6 / SwiftUI and C++20 DSP application.
-      </p>
-      <div class="workflow-grid">
-        <div class="workflow-card">
-          <span class="workflow-kicker">01 / Architecture</span>
-          <h3>Spec-Driven Architecture</h3>
-          <p>Maintained living design specs, workspace agent rules, and automated hooks to keep five native modules (<code>NeotrackerDSP</code>, <code>NeotrackerCore</code>, <code>NeotrackerVST3</code>, <code>NeotrackerAudioHost</code>, <code>NeotrackerUI</code>) coherent across rapid iterations.</p>
-        </div>
-        <div class="workflow-card">
-          <span class="workflow-kicker">02 / Coordination</span>
-          <h3>Parallel Multi-Agent Workflows</h3>
-          <p>Coordinated branch-isolated AI workstreams across DSP, VST3/AU audio hosting, persistence, keyboard routing, and SwiftUI performance before integrating cleanly back to <code>main</code>.</p>
-        </div>
-        <div class="workflow-card">
-          <span class="workflow-kicker">03 / Quality</span>
-          <h3>Verification-Driven Releases</h3>
-          <p>Paired every module with dedicated automated Swift and C++ test suites, UI workflow tests, and repeatable build and signing scripts to validate behavior end-to-end.</p>
-        </div>
-      </div>
-    </section>
-
     <section id="faq">
       <h2>Before you play</h2>
       <div>
@@ -131,11 +106,7 @@
         </details>
         <details>
           <summary>Why does macOS warn about an unidentified developer?</summary>
-          <p>This hobby beta is ad-hoc signed rather than Apple-notarized. Unzip the download, drag <code>Neotracker.app</code> into Applications, and if macOS blocks the first launch, open System Settings &rarr; Privacy &amp; Security and click Open Anyway.</p>
-        </details>
-        <details>
-          <summary>Will there be future updates?</summary>
-          <p>Neotracker is a hobby project shared as a free beta snapshot with no formal roadmap or commitment to future releases.</p>
+          <p>This beta build is ad-hoc signed rather than Apple-notarized. Unzip the download, drag <code>Neotracker.app</code> into Applications, and if macOS blocks the first launch, open System Settings &rarr; Privacy &amp; Security and click Open Anyway.</p>
         </details>
       </div>
     </section>
@@ -152,7 +123,7 @@
     <img src="assets/raccoon.svg" width="62" height="58" alt="">
     <h2 id="download-title">Neotracker Beta for Mac</h2>
     <small>macOS 15+ <b>&middot;</b> Apple silicon <b>&middot;</b> Free Beta (6.7 MB .zip)</small>
-    <p class="install-note">Hobby project beta shared as-is. Unzip and drag <code>Neotracker.app</code> to Applications. Because this build is ad-hoc signed, if macOS blocks first launch, open System Settings &rarr; Privacy &amp; Security &rarr; Open Anyway.</p>
+    <p class="install-note">Unzip and drag <code>Neotracker.app</code> to Applications. Because this beta build is ad-hoc signed, if macOS blocks first launch, open System Settings &rarr; Privacy &amp; Security &rarr; Open Anyway.</p>
     <div class="dialog-actions">
       <a class="button primary download-link" href="Neotracker-Beta-macOS.zip" download><svg aria-hidden="true"><use href="#apple"/></svg>Download Beta (.zip)</a>
     </div>
