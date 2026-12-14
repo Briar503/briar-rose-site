@@ -1019,7 +1019,7 @@
       if (hasExistingAssessmentData()) {
         openConfirmDialog({
           title: 'Load Sample Assessment?',
-          message: 'Loading the sample assessment will replace your current answers and assessment details with an 18-control NIST CSF 2.0 public-sector example.',
+          message: 'Loading the sample assessment will replace your current answers and assessment details with an 18-control NIST CSF 2.0 example.',
           confirmLabel: 'Load Sample',
           onConfirm: loadSampleAssessment
         });
@@ -2430,7 +2430,7 @@
     showToast('Assessment cleared', 'success');
   }
 
-  // --- SAMPLE PUBLIC-SECTOR ASSESSMENT (18 NIST CSF 2.0 CONTROLS) ---
+  // --- SAMPLE ASSESSMENT (18 NIST CSF 2.0 CONTROLS) ---
   async function loadSampleAssessment() {
     try {
       await flushPendingWrites();
@@ -2447,25 +2447,25 @@
           questionId: 'GV.OC-01',
           maturityScore: 4,
           isGap: false,
-          implementationDescription: 'Cybersecurity charter aligns directly to the agency strategic plan and statutory public-service obligations; reviewed annually by the CIO and Executive Steering Committee.'
+          implementationDescription: 'Cybersecurity charter aligns directly to the organization’s strategic plan and regulatory obligations; reviewed annually by the CIO and Executive Steering Committee.'
         },
         {
           questionId: 'GV.OC-03',
           maturityScore: 4,
           isGap: false,
-          implementationDescription: 'Legal and Compliance maintain a regulatory register tracking CJIS, HIPAA, state breach notification statutes, and public records retention mandates.'
+          implementationDescription: 'Legal and Compliance maintain a regulatory register tracking applicable privacy laws, contractual obligations, and data retention requirements.'
         },
         {
           questionId: 'GV.PO-01',
           maturityScore: 3,
           isGap: false,
-          implementationDescription: 'Enterprise Information Security Policy Suite v4.2 published on the agency intranet with mandatory annual employee acknowledgment.'
+          implementationDescription: 'Enterprise Information Security Policy Suite v4.2 published on the company intranet with mandatory annual employee acknowledgment.'
         },
         {
           questionId: 'ID.AM-01',
           maturityScore: 3,
           isGap: false,
-          implementationDescription: 'MDM and CMDB track 98% of agency laptops, servers, and network appliances; automated discovery runs daily on core VLANs.'
+          implementationDescription: 'MDM and CMDB track 98% of corporate laptops, servers, and network appliances; automated discovery runs daily on core VLANs.'
         },
         {
           questionId: 'PR.AA-03',
@@ -2477,7 +2477,7 @@
           questionId: 'PR.DS-02',
           maturityScore: 4,
           isGap: false,
-          implementationDescription: 'TLS 1.3 enforced on all public portals and internal APIs; IPSec site-to-site tunnels connect regional field offices.'
+          implementationDescription: 'TLS 1.3 enforced on all external portals and internal APIs; IPSec site-to-site tunnels connect regional offices.'
         },
         {
           questionId: 'PR.PS-02',
@@ -2495,7 +2495,7 @@
           questionId: 'RS.MA-01',
           maturityScore: 3,
           isGap: false,
-          implementationDescription: 'Agency Incident Response Plan tested twice yearly with tabletop exercises involving Communications, Legal, and State SOC liaisons.'
+          implementationDescription: 'Incident Response Plan tested twice yearly with tabletop exercises involving IT, Communications, Legal, and external security partners.'
         },
 
         // Not Applicable (0) — 2 controls
@@ -2503,13 +2503,13 @@
           questionId: 'PR.AA-06',
           maturityScore: 0,
           isGap: false,
-          implementationDescription: 'Not Applicable: Agency workloads are hosted exclusively in FedRAMP High GovCloud regions; physical facility access controls are inherited from the cloud provider.'
+          implementationDescription: 'Not Applicable: Workloads are hosted exclusively in managed cloud regions; physical facility access controls are inherited from the cloud provider.'
         },
         {
           questionId: 'PR.IR-02',
           maturityScore: 0,
           isGap: false,
-          implementationDescription: 'Not Applicable: No agency-operated data centers remain on premises; environmental protections (HVAC, fire suppression, power) are fully inherited.'
+          implementationDescription: 'Not Applicable: No organization-operated data centers remain on premises; environmental protections (HVAC, fire suppression, power) are fully inherited.'
         },
 
         // Identified Gaps (Low, Moderate, High, Critical) — 7 controls
@@ -2520,7 +2520,7 @@
           impact: 'Critical',
           likelihood: 'Likely',
           implementationDescription: 'Procurement templates include general confidentiality terms, but legacy SaaS renewals lack 24-hour incident notification and right-to-audit clauses.',
-          remediation: '1. Adopt standard State C-SCRM contract addendum with Procurement by Q2.\n2. Remediate top 10 Tier-1 vendor agreements during upcoming renewal cycle.\nOwner: Procurement & GRC Lead.'
+          remediation: '1. Adopt standard vendor security contract addendum with Procurement by Q2.\n2. Remediate top 10 Tier-1 vendor agreements during upcoming renewal cycle.\nOwner: Procurement & GRC Lead.'
         },
         {
           questionId: 'ID.RA-01',
@@ -2546,8 +2546,8 @@
           isGap: true,
           impact: 'Major',
           likelihood: 'Possible',
-          implementationDescription: 'Core relational databases replicate to immutable object storage, while regional grant-tracking file shares rely on standard snapshots.',
-          remediation: 'Migrate grant file shares to immutable, cross-region backup policy and test isolated restore procedures.'
+          implementationDescription: 'Core relational databases replicate to immutable object storage, while regional department file shares rely on standard snapshots.',
+          remediation: 'Migrate department file shares to immutable, cross-region backup policy and test isolated restore procedures.'
         },
         {
           questionId: 'DE.AE-03',
@@ -2580,7 +2580,7 @@
 
       const metadataEntries = [
         { key: 'frameworkId', value: targetId },
-        { key: 'assessmentName', value: 'State Agency FY26 Cybersecurity Posture Review (Sample)' },
+        { key: 'assessmentName', value: 'FY26 Cybersecurity Posture Review (Sample)' },
         { key: 'assessedBy', value: 'Briar Schreiber, CISSP' },
         { key: 'assessmentDate', value: '2026-12-01' }
       ];
