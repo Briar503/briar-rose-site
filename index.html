@@ -23,7 +23,9 @@
       // Storage may be disabled. The theme switch still works for this visit.
     }
   </script>
+  <link rel="stylesheet" href="theme.css">
   <link rel="stylesheet" href="homepage.css">
+  <script src="lace.js" defer></script>
   <script src="homepage.js" defer></script>
 </head>
 
@@ -58,7 +60,7 @@
           <p class="eyebrow">Public sector GRC &nbsp;·&nbsp; CISSP</p>
           <h1>Briar Rose<br><em>Schreiber</em></h1>
           <p class="summary">I build compliance tools and write guides that help people put security policy into practice.</p>
-          <a class="more" href="#about">The person behind the policy <span aria-hidden="true">→</span></a>
+          <a class="solid featured-link" href="tool.html">Try the NIST gap assessment <span aria-hidden="true">↗</span></a>
         </div>
         <div class="art">
           <canvas class="lace" aria-hidden="true"></canvas>
@@ -72,26 +74,23 @@
 
     <section class="wrap work" id="projects" aria-labelledby="work-title">
       <h2 id="work-title">Selected work</h2>
-      <details name="work" id="assessment" open>
-        <summary>
-          <span class="num" aria-hidden="true">01</span>
-          <span class="name">NIST gap assessment</span>
-          <span class="kind">Browser tool</span>
-          <span class="sign" aria-hidden="true"></span>
-        </summary>
-        <div class="detail">
-          <a class="picture" href="grc-tool-screenshot.png" aria-label="Enlarge the assessment screenshot">
-            <img src="grc-tool-screenshot.png" width="1024" height="879"
-              alt="Control maturity by family in the GRC assessment questionnaire">
-          </a>
-          <div class="copy">
-            <p class="eyebrow">Free tool &nbsp; / &nbsp; Works offline</p>
-            <p>I built this tool so teams can check their security controls against NIST guidance without uploading sensitive assessment data.</p>
-            <p class="facts">NIST CSF 2.0 &nbsp; · &nbsp; SP 800-171 &nbsp; · &nbsp; SP 800-172</p>
+      <article id="assessment" aria-labelledby="assessment-title">
+        <div class="copy">
+          <p class="eyebrow"><span class="num">01</span> &nbsp; / &nbsp; Featured project</p>
+          <h3 id="assessment-title">NIST gap <em>assessment</em></h3>
+          <p>I built this tool to show how I evaluate security controls and prioritize gaps. Explore a sample state agency review or start your own. Your data stays in your browser.</p>
+          <p class="facts">NIST CSF 2.0 &nbsp; · &nbsp; SP 800-171 &nbsp; · &nbsp; SP 800-172</p>
+          <div class="project-links">
             <a class="solid" href="tool.html">Launch the tool <span aria-hidden="true">↗</span></a>
+            <a class="more" href="grc-questionnaire.png" data-dark="grc-questionnaire-dark.png" data-preview
+              data-alt="Sample assessment showing the maturity score and implementation evidence for a control">Preview questionnaire <span aria-hidden="true">⤢</span></a>
           </div>
         </div>
-      </details>
+        <a class="picture" href="grc-tool-screenshot.png" data-dark="grc-tool-screenshot-dark.png" aria-label="Enlarge the sample risk heat map">
+          <img src="grc-tool-screenshot.png" width="1200" height="900"
+            alt="NIST CSF 2.0 sample assessment showing seven gaps on a risk heat map by impact and likelihood">
+        </a>
+      </article>
 
       <details name="work" id="publications">
         <summary>

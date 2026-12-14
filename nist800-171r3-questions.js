@@ -1,6 +1,10 @@
-loadNIST800171Framework({
-    name: "NIST SP 800-171r3",
-    description: "Based on NIST Special Publication 800-171 Revision 3",
+window.registerFramework('nist_800_171', {
+    id: "nist_800_171",
+    name: "NIST SP 800-171 Rev. 3",
+    shortName: "SP 800-171r3",
+    description: "NIST Special Publication 800-171 Revision 3 — 97 baseline security requirements across 17 families for protecting Controlled Unclassified Information (CUI) in nonfederal systems.",
+    itemLabel: "Requirements",
+    groupLabel: "Families",
     questions: [
         {
             "id": "03.01.01",
@@ -567,8 +571,8 @@ loadNIST800171Framework({
             "order": 71,
             "family": "Security Assessment and Monitoring",
             "title": "Plan of Action and Milestones",
-            "assessment_question": "Does the organization develop and update a plan of action and milestones (POAM) to document planned remediation actions for system weaknesses?",
-            "gap_description": "The absence of a formal POAM process means that identified security deficiencies are not tracked, prioritized, or systematically remediated, allowing critical vulnerabilities to persist indefinitely."
+            "assessment_question": "Does the organization develop and update a plan of action and milestones (POA&M) to document planned remediation actions for system weaknesses?",
+            "gap_description": "The absence of a formal POA&M process means that identified security deficiencies are not tracked, prioritized, or systematically remediated, allowing critical vulnerabilities to persist indefinitely."
         },
         {
             "id": "03.12.03",

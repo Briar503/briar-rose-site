@@ -1,6 +1,10 @@
-loadNISTCSF2Framework({
+window.registerFramework('nist_csf_2', {
+    id: "nist_csf_2",
     name: "NIST CSF 2.0",
-    description: "Based on NIST Cyber Security Framework 2.0",
+    shortName: "NIST CSF 2.0",
+    description: "NIST Cybersecurity Framework (CSF) 2.0 — 106 outcome-focused subcategories across 6 functions (Govern, Identify, Protect, Detect, Respond, Recover) and 22 categories.",
+    itemLabel: "Subcategories",
+    groupLabel: "Categories",
     questions: [
         {
             "id": "GV.OC-01",

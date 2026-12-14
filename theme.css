@@ -1,0 +1,34 @@
+:root {
+  color-scheme: light;
+  --wine: #783342;
+  --rose: #8f3a4d;
+  --pink: #f6e6ea;
+  --gold: #7a6120;
+  --metal: #b5952f;
+  --paper: #fffdfb;
+  --ink: #261f1e;
+  --soft: #574c4b;
+  --edge: #e5d6d4;
+  --button-text: white;
+  --wash: linear-gradient(90deg, #fffcf8 16%, #fbf5f6 52%, var(--pink));
+  --contact: linear-gradient(120deg, var(--pink), #fbf5f6 51%, var(--pink));
+  --serif: Baskerville, "Times New Roman", serif;
+  --sans: Inter, "Helvetica Neue", Arial, sans-serif;
+  --pad: 5.6cqw;
+  --vertical: 4.8cqw;
+}
+
+:root.dark {
+  color-scheme: dark;
+  --wine: #edced6;
+  --rose: #e2b0bd;
+  --pink: #432d33;
+  --gold: #dfc97d;
+  --paper: #1c1917;
+  --ink: #faf5f2;
+  --soft: #ddd2ce;
+  --edge: #564247;
+  --button-text: #261f1e;
+  --wash: linear-gradient(90deg, var(--paper), #322428 52%, #402b32);
+  --contact: linear-gradient(120deg, var(--pink), #261f1e 51%, var(--pink));
+}
